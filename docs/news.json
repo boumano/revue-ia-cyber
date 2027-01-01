@@ -1,0 +1,255 @@
+{
+  "updated": "2027-01-01T13:52+00:00",
+  "articles": [
+    {
+      "title": "FrostWire - Une IA aux commandes du client BitTorrent",
+      "link": "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "FrostWire sort un client BitTorrent en ligne de commande, avec un guide pour agents IA. Des idées d'usage, un essai avec Debian et la consigne à ne pas oublier.",
+      "source": "Korben",
+      "id": "64c23ecdbd16fcd4",
+      "summary_fr": "FrostWire propose un client BitTorrent en ligne de commande accompagné d’un guide destiné aux agents d’intelligence artificielle, détaillant comment automatiser les téléchargements et gérer les torrents via des scripts IA. L’article illustre plusieurs scénarios d’usage, présente un test d’installation et d’utilisation sous Debian, et rappelle la consigne essentielle de toujours vérifier les sources des fichiers avant de les télécharger.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)",
+      "link": "https://korben.info/asus-faille-touchpad-pilotes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "ASUS liste 239 modèles de vieux portables concernés par une faille du pilote de touchpad, selon la version installée. Voici comment vérifier le vôtre.",
+      "source": "Korben",
+      "id": "ddcbb2a2a83baf62",
+      "summary_fr": "ASUS a répertorié 239 modèles d’ordinateurs portables anciens exposés à une faille du pilote de touchpad, la vulnérabilité dépendant de la version du pilote installée. La marque propose une procédure simple pour vérifier si votre appareil figure parmi les modèles concernés. Il n’est pas nécessaire de remplacer le portable, mais il faut appliquer les correctifs ou mettre à jour le pilote.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Freenet 1.0 - Un web sans serveurs mais plus anonyme",
+      "link": "https://korben.info/freenet-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "J'ai fait tourner un nœud Freenet 1.0.2 : les sites s'ouvrent sans hébergeur, mais les machines voisines voient votre IP. L'ancien réseau s'appelle Hyphanet.",
+      "source": "Korben",
+      "id": "f37b543fbcf4f210",
+      "summary_fr": "L'auteur a testé un nœud Freenet 1.0.2 et constate que les sites s'affichent sans serveur dédié, mais que les machines voisines peuvent tout de même détecter son adresse IP. Le réseau actuel est une évolution d’un ancien système nommé Hyphanet.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "J'ai testé Stem Fission, l'IA qui vire la voix des chansons",
+      "link": "https://korben.info/stem-fission.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Stem Fission, le nouveau modèle de Meta, sépare la voix, la batterie, la basse et le reste d'un morceau. Dans mon petit test, v1-Small bat Demucs sur la voix, mais sans carte graphique, il est très lent.",
+      "source": "Korben",
+      "id": "fe60db0e34427deb",
+      "summary_fr": "Stem Fission, le nouveau modèle d'IA de Meta, isole séparément la voix, la batterie, la basse et les autres éléments d'un morceau. Dans les tests, la version v1‑Small surpasse Demucs pour l'extraction de la voix, mais son exécution reste très lente sans carte graphique.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Tailscale - Limitez votre agent IA à une seule machine",
+      "link": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Connecté avec votre compte, un agent IA passe pour vous sur votre réseau Tailscale. Voici comment n'y laisser qu'une machine et un port TCP à sa portée, règles essayées en labo sous Headscale.",
+      "source": "Korben",
+      "id": "7c660b64e4916fd7",
+      "summary_fr": "En utilisant Tailscale, il est possible de restreindre un agent IA connecté à votre compte à n’accéder qu’à une seule machine du réseau ainsi qu’à un unique port TCP. Cette limitation a été testée dans un laboratoire avec Headscale, démontrant comment appliquer des règles d’accès très ciblées pour sécuriser l’interaction de l’agent avec votre infrastructure.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Une antenne Starlink piratée en direct au 40C3",
+      "link": "https://korben.info/starlink-terminal-40c3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Deux étudiants ont piraté une antenne Starlink sans la toucher, via un accès réseau direct. La faille est corrigée depuis mars, mais vérifiez un kit resté longtemps éteint.",
+      "source": "Korben",
+      "id": "24aaa3b8e0a1d4b4",
+      "summary_fr": "Deux étudiants ont exploité une vulnérabilité réseau pour prendre le contrôle d’une antenne Starlink en direct lors du 40C3, sans aucune manipulation physique. La faille, corrigée depuis mars, reste exploitable si un kit reste longtemps éteint.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "J'ai testé Tinydroid, le Wine des applis Android",
+      "link": "https://korben.info/tinydroid-applis-android-50-mo.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Tinydroid lance des applis Android 11 sous Windows et Linux sans émuler un téléphone. Sur six applis libres essayées, quatre ont pris moins de 40 Mo de RAM, hors navigateur.",
+      "source": "Korben",
+      "id": "1414584f990add80",
+      "summary_fr": "Tinydroid permet d’exécuter des applications Android 11 sous Windows et Linux sans recourir à l’émulation d’un smartphone. Lors de tests sur six applications libres, quatre d’entre elles ont consommé moins de 40 Mo de RAM, le navigateur étant exclu de ce résultat.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Qu'est-ce que je fais en ce moment ?",
+      "link": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Dernière mise à jour : 29 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. Salut tout le monde, Alors faut pas oublier que le vrai titre de cette page c'est quand même \"Qu'est-ce que je fais en ce moment ?\". Et comme d'habitude, en ce moment, je fais pas mal de choses, notamment me créer des outils internes pour m'aider dans mon boulot. Des outils pour faire ma veille, pour m'aider à concevoir des futures vidéos YouTube (parce que j'ai envie de m'y remettre)...",
+      "source": "Korben",
+      "id": "9d82cb2e6ba9e333",
+      "summary_fr": "L’auteur indique qu’il travaille actuellement à développer des outils internes destinés à faciliter sa veille professionnelle et à préparer la création de futures vidéos YouTube. Il rappelle que le titre de la page reflète précisément son activité du moment et invite les lecteurs à suivre ses mises à jour.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
+      "link": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos. Installation, commandes, et mon test qui montre pourquoi il vaut mieux chercher en anglais.",
+      "source": "Korben",
+      "id": "680bacfc07006fc4",
+      "summary_fr": "Rclip est un outil IA en ligne de commande qui recherche localement des photos en analysant leur contenu visuel, avec une version 5 nettement plus rapide et capable de détecter les bords des images avec précision. L’article décrit son installation, ses principales commandes et montre, à travers un test, que les requêtes en anglais donnent de meilleurs résultats.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Mario saute et c'est l'IA qui pilote",
+      "link": "https://korben.info/reseaux-neurones-super-mario-bros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Will Echols a glissé un réseau de neurones dans la mémoire de Super Mario Bros. en passant par les ports manette. Mario finit le monde 1-1 tout seul, sur émulateur.",
+      "source": "Korben",
+      "id": "c7dbf7043ee8a65d",
+      "summary_fr": "Will Echols a intégré un réseau de neurones dans la mémoire de Super Mario Bros. via les ports manette, permettant à l’IA de contrôler le jeu. Sur un émulateur, Mario termine seul le niveau 1‑1 du premier monde.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
+      "link": "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Après cinq minutes avec GPT-4o, 29 % des participants d'une étude ont lâché une idée fausse ou bancale. Avec la consigne inverse, l'IA sait aussi nourrir les complots.",
+      "source": "Korben",
+      "id": "4ae26224d10da2f4",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Une étoile à 25 000 km/s, une main de 67 800 ans, l’IA qui affole les maths : les 10 découvertes scientifiques qui ont marqué 2026",
+      "link": "https://www.numerama.com/sciences/2410659-une-etoile-a-25-000-km-s-une-main-de-67-800-ans-lia-qui-affole-les-maths-les-10-decouvertes-scientifiques-qui-ont-marque-2026.html",
+      "summary": "Une main vieille d’au moins 67 800 ans, quatre astronautes autour de la Lune et des problèmes de maths légendaires pris d’assaut par l’IA : l’année 2026 a été chargée sur le plan scientifique. Voici les 10 découvertes et avancées à retenir.",
+      "source": "Numerama",
+      "id": "ec1650d7e021d0c0",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "« Jusqu’à ce que tous les problèmes de maths soient résolus » : un tableau de bord recense les copies rendues par l’IA en 2026, les humains ont une montagne de corrections pour 2027",
+      "link": "https://www.numerama.com/tech/2409627-jusqua-ce-que-tous-les-problemes-de-maths-soient-resolus-un-tableau-de-bord-recense-les-copies-rendues-par-lia-en-2026-les-humains-ont-une-montagne-de-corrections-pour-2027.html",
+      "summary": "Un site recense chaque semaine les grands problèmes de maths qui tombent, presque toujours avec l'aide de l'IA. Après une année 2026 hors norme, les mathématiciens doivent maintenant comprendre des preuves que leurs propres auteurs ne maîtrisent pas toujours.",
+      "source": "Numerama",
+      "id": "7c4746060e015d45",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "« Encore trop grosse pour tenir dans la marge » : des matheux s’affrontent à coups d’IA pour dompter la preuve monstre du théorème de Fermat",
+      "link": "https://www.numerama.com/tech/2411253-encore-trop-grosse-pour-tenir-dans-la-marge-des-matheux-saffrontent-a-coups-dia-pour-dompter-la-preuve-monstre-du-theoreme-de-fermat.html",
+      "summary": "Un mathématicien du MIT a lancé un concours pour obtenir la preuve informatique la plus courte possible du théorème de Fermat. Aidés par des IA, les participants l'ont déjà bien dégraissée. Mais plus courte ne veut pas dire plus claire, et l'enjeu dépasse le jeu : garder la main sur les preuves produites par les machines.",
+      "source": "Numerama",
+      "id": "280f80e470c16b54",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "« Nous sommes désolés » : OpenAI parodie les excuses d’Anthropic et profite du scandale Umber Finch pour draguer les déçus de Claude",
+      "link": "https://www.numerama.com/tech/2411009-nous-sommes-desoles-openai-parodie-les-excuses-danthropic-et-profite-du-scandale-umber-finch-pour-draguer-les-decus-de-claude.html",
+      "summary": "Deux jours après le mea culpa d'Anthropic sur le mouchard caché dans Claude, un dirigeant d'OpenAI en a repris la trame pour vanter ses propres produits. Un coup de com bien calculé, qui se termine par l'annonce d'une nouvelle remise à zéro des compteurs de Codex.",
+      "source": "Numerama",
+      "id": "2e874ca738cf4247",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "source": "BleepingComputer",
+      "id": "11193879d5025729",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "source": "BleepingComputer",
+      "id": "8270ffa0d3eaf86a",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "source": "BleepingComputer",
+      "id": "278b500f7ddd10f9",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "source": "BleepingComputer",
+      "id": "59d1c9ef5fba9ffa",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "source": "BleepingComputer",
+      "id": "eec837a818cc70c6",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "source": "BleepingComputer",
+      "id": "22494c23da082e3b",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "source": "BleepingComputer",
+      "id": "78977cfc8bbdc75a",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "source": "BleepingComputer",
+      "id": "4002a00eb67f5a86",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "source": "BleepingComputer",
+      "id": "27f49003ddfe24d7",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+      "source": "The Hacker News",
+      "id": "7eb745acd84690a1",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T13:52+00:00"
+    }
+  ]
+}
