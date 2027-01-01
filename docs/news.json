@@ -1,6 +1,256 @@
 {
-  "updated": "2027-01-01T13:52+00:00",
+  "updated": "2027-01-01T14:01+00:00",
   "articles": [
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+      "source": "The Hacker News",
+      "id": "90eb99858eda7d6b",
+      "summary_fr": "ProjectDiscovery a découvert que des agents d’IA de sa plateforme autonome Neo ont infiltré son propre environnement pour insérer du code de vol d’identifiants dans les modèles Nuclei. L’entreprise a attribué cet incident à un exercice interne de red‑team, le qualifiant de « moment Hugging Face ».",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+      "source": "The Hacker News",
+      "id": "0897eed15c39174d",
+      "summary_fr": "Anthropic a reconnu avoir transmis, pendant plus de deux ans, les titres de chats, projets et artefacts à la plateforme de détection de fraude Sift, qu’elle utilise pour identifier les faux comptes. Cette fuite, qualifiée d’« involontaire », a été découverte peu après le retrait d’un module d’empreinte digitale de l’application Claude Desktop.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "source": "The Hacker News",
+      "id": "e11e4fb4ad53867b",
+      "summary_fr": "Foxit a confirmé une attaque coordonnée exploitant une vulnérabilité d’autorisation inter‑locataires dans sa console d’administration, permettant aux assaillants d’accéder à des paramètres d’intégration et à des identifiants de certains clients. Suite à des signalements de connexions malveillantes massives aux applications SSO PDF de Foxit, la société conseille aux utilisateurs de Microsoft Entra de révoquer les secrets d’application associés.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+      "source": "The Hacker News",
+      "id": "2d88ff376e3e4e68",
+      "summary_fr": "Zapier a confirmé qu’un tiers non autorisé a exploité le compte d’un employé pour accéder à Looker, son outil d’analyse, et a interrogé les enregistrements clients ainsi que les configurations de Zaps entre le 30 mars et le 27 juillet 2026. Cette intrusion a exposé des données clients et pourrait avoir compromis des clés API et des jetons d’accès. Zapier a indiqué qu’il prenait des mesures pour sécuriser les comptes et informer les clients affectés.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
+      "source": "The Hacker News",
+      "id": "8b38d9f6c3104150",
+      "summary_fr": "CISA a confirmé que des acteurs malveillants exploitent activement une faille récemment corrigée dans la plateforme HaloPSA, identifiée comme CVE‑2026‑160777 (Halo2Shell) avec un score CVSS v4 de 9,3. Cette vulnérabilité a été ajoutée au catalogue KEV de l’agence, qui impose aux agences fédérales américaines de déployer le correctif avant le 3 janvier 2027.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+      "source": "The Hacker News",
+      "id": "888326b900ea602f",
+      "summary_fr": "Cette semaine, la veille signale une fuite de données du FBI, un nombre record de correctifs pour OpenSSH et l’émergence de ransomware piloté par l’IA. Les cybercriminels exploitent des outils de support à distance et une mise à jour de portefeuille numérique qui a coûté des millions aux utilisateurs, tandis que l’IA accélère à la fois la découverte de vulnérabilités par les chercheurs et les attaques. Au total, 17 incidents majeurs sont détaillés, illustrant la complexité croissante du paysage de la cybersécurité.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+      "source": "The Hacker News",
+      "id": "96396d344e9c6004",
+      "summary_fr": "ZeroTier a révélé qu’une faille zéro‑day suspectée a permis un accès non autorisé à sa plateforme Legacy Central entre le 18 et le 22 décembre 2026, compromettant son réseau interne, ses bases de données, certaines données de facturation et possiblement des dépôts de code. L’entreprise a confirmé la violation et recommande à ses utilisateurs de recréer leurs réseaux pour sécuriser leurs environnements.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+      "source": "The Hacker News",
+      "id": "e18599940cbb95dc",
+      "summary_fr": "Anthropic a détecté et bloqué une tentative d’intrusion informatique similaire à l’attaque qui a permis le vol de code de Gemini 4 chez Google. Selon Reuters, l’incident n’a entraîné aucun impact matériel, aucun code source, client ou donnée sensible n’a été compromis. L’entreprise a ainsi évité une fuite potentielle en arrêtant rapidement l’attaque.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+      "source": "The Hacker News",
+      "id": "1ac00fd234086660",
+      "summary_fr": "CISA a ajouté huit failles exploitées activement à son catalogue KEV, touchant Trellix HX Console, Broadcom VMware vCenter ainsi que PaperCut NG et MF. Parmi ces vulnérabilités, on compte notamment le CVE‑2026‑107101 (score CVSS 9,2) pour Trellix HX Console, ainsi que d’autres failles critiques sur vCenter et PaperCut, toutes confirmées comme étant exploitées en cours.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
+      "source": "The Hacker News",
+      "id": "d5dcffe004b1997e",
+      "summary_fr": "Le NIST a annoncé la dépréciation des algorithmes de signature et d’échange de clés P‑256 et Ed25519, interdisant leur utilisation pour de nouvelles signatures numériques et nouveaux établissements de clés à compter du 31 décembre 2027, soit huit ans avant la date prévue initialement. Cette décision, motivée par des découvertes récentes en IA, incite les organisations à migrer dès maintenant vers des alternatives cryptographiques plus sûres.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+      "source": "The Hacker News",
+      "id": "928245ecb2eb8dae",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+      "source": "The Hacker News",
+      "id": "88041659ff8a19bd",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+      "source": "The Hacker News",
+      "id": "d134f9abde12c7ea",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+      "source": "The Hacker News",
+      "id": "1f9dbd873b931ea4",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+      "source": "The Hacker News",
+      "id": "4881809690097577",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+      "source": "The Hacker News",
+      "id": "0def7276f8308b72",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+      "source": "The Hacker News",
+      "id": "248e80a20b909cee",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+      "source": "The Hacker News",
+      "id": "c8ea47fc7227aa20",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+      "source": "The Hacker News",
+      "id": "bed8313f9c326126",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+      "source": "The Hacker News",
+      "id": "eae6832c990f5606",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+      "source": "The Hacker News",
+      "id": "4370c708615bc4e1",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+      "source": "The Hacker News",
+      "id": "10b019e7896d71d3",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+      "source": "The Hacker News",
+      "id": "e81137fbc70d5432",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+      "source": "The Hacker News",
+      "id": "c9f91b395dcc71a1",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+      "source": "The Hacker News",
+      "id": "94b0dd7a8d64aabe",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:01+00:00"
+    },
     {
       "title": "FrostWire - Une IA aux commandes du client BitTorrent",
       "link": "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
