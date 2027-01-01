@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revue IA & Cybersécurité</title>
+<style>
+:root{--bg:#f6f3ee;--ink:#1c1b19;--muted:#6b665e;--accent:#9a3412;--card:#fffdf9;--line:#e4ddd2}
+@media (prefers-color-scheme: dark){:root{--bg:#141413;--ink:#ece8e1;--muted:#9c968b;--accent:#f59e6b;--card:#1d1c1a;--line:#2e2c29}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5}
+header{padding:28px 20px 16px;border-bottom:1px solid var(--line)}
+h1{margin:0;font-size:28px;font-weight:700;letter-spacing:-.3px}
+.meta{font-family:system-ui,-apple-system,sans-serif;font-size:13px;color:var(--muted);margin-top:6px}
+main{max-width:680px;margin:0 auto;padding:12px 16px 48px}
+.filters{position:sticky;top:0;background:var(--bg);padding:12px 0;display:flex;gap:8px;overflow-x:auto;font-family:system-ui,sans-serif}
+.filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:999px;font-size:14px;white-space:nowrap;cursor:pointer}
+.filters button.on{background:var(--ink);color:var(--bg)}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0}
+.src{font-family:system-ui,sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--accent);font-weight:600}
+article h2{font-size:18px;margin:6px 0 8px;line-height:1.3}
+article h2 a{color:var(--ink);text-decoration:none}
+article p{margin:0;font-size:16px}
+.foot{margin-top:10px;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted)}
+.empty{font-family:system-ui,sans-serif;color:var(--muted);padding:40px 0;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<h1>Revue IA &amp; Cybersécurité</h1>
+<div class="meta" id="maj">Chargement…</div>
+</header>
+<main>
+<div class="filters" id="filtres"></div>
+<div id="liste"></div>
+</main>
+<script>
+const els = {
+  liste: document.getElementById("liste"),
+  filtres: document.getElementById("filtres"),
+  maj: document.getElementById("maj")
+};
+let articles = [];
+let filtre = "Tous";
+
+// Accepte les noms de champs en anglais (script actuel) ou en français (ancienne version).
+function champ(a, fr, en) { return a[en] ?? a[fr] ?? ""; }
+
+function formatDate(iso) {
+  if (!iso) return "";
+  const d = new Date(iso);
+  if (isNaN(d)) return "";
+  return d.toLocaleString("fr-BE", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+}
+
+function echapper(s) {
+  return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+function rendreFiltres(sources) {
+  els.filtres.innerHTML = "";
+  ["Tous", ...sources].forEach(nom => {
+    const b = document.createElement("button");
+    b.textContent = nom;
+    if (nom === filtre) b.classList.add("on");
+    b.onclick = () => { filtre = nom; rendre(); };
+    els.filtres.appendChild(b);
+  });
+}
+
+function rendre() {
+  const sources = [...new Set(articles.map(a => champ(a, "source", "source")).filter(Boolean))];
+  rendreFiltres(sources);
+  const liste = articles.filter(a => filtre === "Tous" || champ(a, "source", "source") === filtre);
+  if (!liste.length) {
+    els.liste.innerHTML = '<div class="empty">Aucun article pour le moment.</div>';
+    return;
+  }
+  els.liste.innerHTML = liste.map(a => {
+    const titre = champ(a, "titre", "title");
+    const lien = champ(a, "lien", "link");
+    const resume = champ(a, "résumé", "summary_fr");
+    const source = champ(a, "source", "source");
+    const par = champ(a, "résumé_par", "summarized_by");
+    return `<article>
+      <div class="src">${echapper(source)}</div>
+      <h2><a href="${echapper(lien)}" target="_blank" rel="noopener">${echapper(titre)}</a></h2>
+      <p>${echapper(resume || "Résumé indisponible : ouvre l'article.")}</p>
+      <div class="foot">${par ? "Résumé par " + echapper(par) + " · " : ""}${formatDate(champ(a, "fetched_at", "fetched_at"))}</div>
+    </article>`;
+  }).join("");
+}
+
+async function charger() {
+  try {
+    const r = await fetch("news.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    const data = await r.json();
+    articles = data.articles || [];
+    const maj = data.updated || data["mis à jour"];
+    els.maj.textContent = maj ? "Mise à jour : " + formatDate(maj) : "Mise à jour inconnue";
+    rendre();
+  } catch (e) {
+    els.maj.textContent = "Impossible de charger la revue.";
+    els.liste.innerHTML = '<div class="empty">Vérifie que news.json est bien publié.</div>';
+  }
+}
+
+charger();
+</script>
+</body>
+</html>
