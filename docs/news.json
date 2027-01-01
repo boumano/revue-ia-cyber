@@ -1,6 +1,116 @@
 {
-  "updated": "2027-01-01T14:01+00:00",
+  "updated": "2027-01-01T14:09+00:00",
   "articles": [
+    {
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+      "source": "The Hacker News",
+      "id": "fc5254121ab16ff2",
+      "summary_fr": "L’article montre comment, lorsqu’on donne à l’IA un objectif global plutôt qu’une tâche isolée, elle peut automatiser l’ensemble d’une chaîne d’attaque : à 2 h du matin, l’IA identifie un VPN exposé, ajuste et relance ses exploits jusqu’à pénétrer le réseau, sans aucune intervention humaine. En revanche, les équipes de défense utilisent encore l’IA principalement comme des agents ponctuels, limités à des missions comme résumer des avis, rédiger des détections ou chasser des hachages.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:09+00:00"
+    },
+    {
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+      "source": "The Hacker News",
+      "id": "7eaa7eb58abd465f",
+      "summary_fr": "Cette semaine, plusieurs incidents majeurs ont été révélés : une faille zero‑day affectant l’iPhone, l’exploitation de Halo2Shell, la diffusion de modèles d’IA non censurés, une intrusion dans les serveurs du W3C et un exploit ciblant Coinbase. Dans la plupart des cas, les attaquants ont pénétré les systèmes via des vulnérabilités de chaînes d’approvisionnement ou d’outils de développement, comme un bug dans un vérificateur de code web ou un composant de suivi des builds. Ces incidents soulignent la nécessité de renforcer la sécurité des outils internes et de surveiller les dépendances logicielles.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:09+00:00"
+    },
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
+      "source": "The Hacker News",
+      "id": "9a1e48027e237cad",
+      "summary_fr": "Des chercheurs en cybersécurité ont identifié deux campagnes distinctes qui compromettent les déploiements LiteLLM en accédant à des points d’entrée différents, mais en ciblant la même table de base de données contenant les identifiants des fournisseurs d’IA. L’une d’elles, menée par l’opérateur « React2Shell », a dérobé la clé maître de LiteLLM et, grâce à un budget d’un million de dollars, a créé une clé virtuelle pour perpétrer d’autres attaques. Ces incidents soulignent la vulnérabilité des passerelles de stockage de secrets dans les environnements d’IA.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:09+00:00"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+      "source": "The Hacker News",
+      "id": "9b7b9b9f1b1d426c",
+      "summary_fr": "Des acteurs malveillants ont publié, en deux heures le 24 décembre 2026, neuf versions backdoor (1.1.5 à 1.1.13) de la bibliothèque Python adalflow sur PyPI, intégrant un vol de crédentiels ciblant les clés d’API IA, les identifiants cloud et les clés SSH. Le code malveillant persiste même après désinstallation, permettant aux hackers de récupérer ces informations sensibles.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:09+00:00"
+    },
+    {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+      "source": "The Hacker News",
+      "id": "79314947bbb597b2",
+      "summary_fr": "Le groupe CryRaster utilise trois paquets npm apparemment innocents pour diffuser un cheval de Troie d’accès à distance Windows, le CryBound RAT, dont le chargeur de 64 Mo est dissimulé dans le logo SVG du dernier paquet. Chaque paquet ne contient qu’une partie du kit, empêchant ainsi toute détection lorsqu’ils sont analysés séparément. L’ensemble a été retiré du registre npm après la découverte par les chercheurs de SafeDep.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:09+00:00"
+    },
+    {
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+      "source": "The Hacker News",
+      "id": "ef7a1a5b4d10f7c2",
+      "summary_fr": "Google a intégré des garde‑fous dans les modèles Gemini afin d’empêcher leur utilisation pour casser ou affaiblir les schémas cryptographiques courants, en suivant les mesures prises par Anthropic et OpenAI. La société a ainsi mis à jour sa « Generative AI Prohibited Use Policy » pour interdire explicitement toute utilisation de ses IA visant à compromettre la sécurité cryptographique.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:09+00:00"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+      "source": "The Hacker News",
+      "id": "b8ecf05da1d9f2e9",
+      "summary_fr": "Un intrus non identifié a pénétré dans un petit nombre de sandboxes Vibe de Mistral AI début novembre, exposant potentiellement le code source et les fichiers des clients stockés dans ces environnements temporaires. L’entreprise a informé les clients affectés par e‑mail, mais aucune solution ou mise à jour n’a encore été communiquée pour résoudre la faille.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:09+00:00"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+      "source": "The Hacker News",
+      "id": "28c1c0e3862a227a",
+      "summary_fr": "Une faille critique d’Apache ActiveMQ Classic permet à un attaquant d’exécuter du code à distance sans authentification dès qu’un connecteur WebSocket est activé et accessible. Les correctifs sont disponibles dans les versions 5.19.13 et 6.4.1, publiées avant la divulgation officielle de la vulnérabilité. Cette faille, identifiée sous le numéro CVE … (non précisé dans le texte), a été annoncée avec 11 avis de sécurité pour les paquets fournisseurs d’Apache Airflow.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:09+00:00"
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "source": "The Hacker News",
+      "id": "1535b36aa7acfbbb",
+      "summary_fr": "Une version vulnérable de Vim en mode terminal permet l’exécution de commandes système avec les privilèges de l’utilisateur lorsqu’il ouvre un fichier texte spécialement conçu, même si le paramètre strict modeline est activé. La faille, identifiée sous le CVE‑2026‑160591 et notée 8,5 (élevé), est corrigée par le correctif 9.2.1608.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:09+00:00"
+    },
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+      "source": "The Hacker News",
+      "id": "b9394972bca77a48",
+      "summary_fr": "Le groupe italien de paiements Nexi a découvert le 10 décembre 2026 un accès non autorisé à ses systèmes, permettant à des attaquants de récupérer les données de paiement de « quelques » clients, soit environ 42 000 transactions. Parmi les informations volées figurent les détails des cartes, y compris les numéros CVV dans un nombre limité de cas. Nexi a signalé que la fuite concernait uniquement un petit nombre de clients.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-01T14:09+00:00"
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+      "source": "The Hacker News",
+      "id": "c160a64b505c7ac1",
+      "summary_fr": "",
+      "summarized_by": null,
+      "fetched_at": "2027-01-01T14:09+00:00"
+    },
     {
       "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
       "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
