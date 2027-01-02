@@ -1,6 +1,46 @@
 {
-  "updated": "2027-01-01T14:09+00:00",
+  "updated": "2027-01-02T11:54+00:00",
   "articles": [
+    {
+      "title": "Ma sélection 100% meufs pour votre veille tech 2027",
+      "link": "https://korben.info/meufs-tech-a-suivre-2027.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Électronique, Linux, code, sécurité, IA, espace... Voici 47 meufs de la tech chez qui j'apprends toujours quelque chose, avec un contenu pour commencer.",
+      "source": "Korben",
+      "id": "afffd180eb6dd1fb",
+      "summary_fr": "L’article propose une sélection de 47 femmes expertes en électronique, Linux, programmation, cybersécurité, IA et spatial, dont le travail constitue une source d’apprentissage. Chaque profil est accompagné de ressources ou de contenus pour débuter dans ces domaines. L’auteur invite les lecteurs à suivre ces professionnelles pour enrichir leur veille technologique en 2027.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-02T11:54+00:00"
+    },
+    {
+      "title": "Un film d’animation Demon Slayer fait entièrement par IA, la fatigue qui s’installe dans WoW forever, et une mise à jour (très) attendue sur GTA 6, c’est le récap pop culture de la semaine",
+      "link": "https://www.numerama.com/pop-culture/2411225-un-film-danimation-demon-slayer-fait-entierement-par-ia-la-fatigue-qui-sinstalle-dans-wow-forever-et-une-mise-a-jour-tres-attendue-sur-gta-6-cest-le-recap-pop-culture-de-la-semaine.html",
+      "summary": "Un fan a réalisé un film Demon Slayer de 103 minutes entièrement à l'aide de l'IA générative, et ça n'a pas du tout plu à Sony, qui possède les droits de la licence. Le niveau 60 de World of Warcraft: Forever ne plaît pas non plus aux joueuses et aux joueurs, qui se lassent déjà du jeu de Blizzard. Du côté de Rockstar, les amateurs de GTA 6 pestent encore contre l'effet de vignettage au bord de l'écran, et le studio semble enfin les écouter. Beaucoup de colère dans le récap pop culture de cette dernière semaine de l'année. Il était temps de passer en 2027.",
+      "source": "Numerama",
+      "id": "ed86c70b83b236bc",
+      "summary_fr": "Un fan a créé un film de 103 minutes inspiré de Demon Slayer entièrement généré par IA, ce qui a déplu à Sony, détenteur des droits. Le niveau 60 de World of Warcraft : Forever suscite lassitude et mécontentement parmi les joueurs, tandis que Rockstar semble enfin répondre aux critiques sur le vignettage de GTA 6. Le récapitulatif pop‑culture de la semaine reflète ces tensions croissantes.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-02T11:54+00:00"
+    },
+    {
+      "title": "MacBook Neo, forfait Free Max, agents IA… Voici nos 7 coups de cœur tech de 2026",
+      "link": "https://www.numerama.com/tech/2409169-macbook-neo-forfait-free-max-agents-ia-voici-nos-7-coups-de-coeur-tech-de-2026.html",
+      "summary": "2026 n'a pas été qu'une année de crises et de hausses de prix : plusieurs épisodes majeurs ont rythmé l'année. Numerama vous propose une sélection des 7 réussites qui ont marqué l'année des nouvelles technologies. Un autre article est consacré aux ratés de l'année.",
+      "source": "Numerama",
+      "id": "f26d01475ce7397d",
+      "summary_fr": "2026 a été marquée par des crises et des hausses de prix, mais aussi par sept innovations majeures – dont le MacBook Neo, le forfait Free Max et les agents IA – que Numerama a sélectionnées comme coups de cœur technologiques de l'année. Un autre article de la même série recense les ratés de 2026.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-02T11:54+00:00"
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "source": "The Hacker News",
+      "id": "6f107b622ae4a9c3",
+      "summary_fr": "Le kit d’exploitation d0wnp0ur, première chaîne connue visant iOS 27, infecte les appareils via le navigateur Safari sans aucune interaction de l’utilisateur, selon iVerify et Report URI. Il s’appuie sur l’exploit fonctionnel de la vulnérabilité CVE‑2026‑132519 et reprend le code du précédent kit sl0pra1n. Les acteurs malveillants l’utilisent déjà activement sur des sites web compromis.",
+      "summarized_by": "Groq",
+      "fetched_at": "2027-01-02T11:54+00:00"
+    },
     {
       "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
       "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
